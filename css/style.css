@@ -1,0 +1,69 @@
+/* General Styling */
+body {
+    font-family: 'Unna', serif;
+    background-color: #f4ece1;
+    /* Krem kertas tua */
+    color: #4a3728;
+}
+
+.title-jawa {
+    font-family: 'Great Vibes', cursive;
+    color: #d4af37;
+    /* Gold */
+}
+
+/* Parallax Effect */
+.parallax {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* Background Images */
+.hero {
+    background-image: url('../img/bg-hero.jpg');
+    /* Pastikan file ada */
+}
+
+.couple {
+    background-image: url('../img/bg-pattern.jpeg');
+    /* Motif Batik */
+}
+
+/* Helpers */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.content-box {
+    position: relative;
+    z-index: 2;
+}
+
+.bg-gold-transparent {
+    background: rgba(212, 175, 55, 0.9);
+    color: #fff;
+}
+
+.border-gold {
+    border: 2px solid #d4af37;
+    color: #d4af37;
+}
+
+.divider {
+    width: 100px;
+    height: 3px;
+    background: #d4af37;
+    margin: 20px auto;
+}
